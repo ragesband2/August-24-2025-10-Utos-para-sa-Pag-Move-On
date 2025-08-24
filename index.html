@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 10 Utos para sa Pag-Move On</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .utong {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        
+        .utos-item {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .utos-item:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.25);
+        }
+        
+        .emoji {
+            font-size: 2rem;
+            min-width: 50px;
+            text-align: center;
+        }
+        
+        .text {
+            flex-grow: 1;
+            font-size: 1.1rem;
+        }
+        
+        .summary-section {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .summary-section:hover {
+            transform: scale(1.02);
+            background: rgba(255, 255, 255, 0.25);
+        }
+        
+        .summary-emoji {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .speaking-indicator {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .speaking {
+            opacity: 1;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        .pulse {
+            animation: pulse 1s infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 10 Utos para sa Pag-Move On</h1>
+        
+        <div class="utong">
+            <div class="utos-item" data-text="Huwag nang mag-stalk ng mga social media nila. Ito ay nagdudulot lamang ng mas matinding sakit.">
+                <span class="emoji">🚫</span>
+                <span class="text">Huwag nang mag-stalk ng mga social media nila.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="utos-item" data-text="Tanggapin mo na na wala na. Ang pagtanggi ay nagpapahaba lamang ng pagdurusa.">
+                <span class="emoji">💔</span>
+                <span class="text">Tanggapin mo na na wala na.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="utos-item" data-text="Pahalagahan ang iyong sarili. Ang iyong kaligayahan ay dapat muna ngayon.">
+                <span class="emoji">🧘‍♀️</span>
+                <span class="text">Pahalagahan ang iyong sarili.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="utos-item" data-text="Palibutan mo ang iyong sarili ng mga kaibigan na sumusuporta at nagpapasaya sayo.">
+                <span class="emoji">👥</span>
+                <span class="text">Palibutan mo ang iyong sarili ng mga kaibigan na sumusuporta.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="utos-item" data-text="Buhayin muli ang iyong mga hobi at mga pagnanais na iniwan mo noon.">
+                <span class="emoji">✨</span>
+                <span class="text">Buhayin muli ang iyong mga hobi.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="utos-item" data-text="Magplano ng bagong gawain at mga pakikipagsapalaran na ika'y naghihintay.">
+                <span class="emoji">📅</span>
+                <span class="text">Magplano ng bagong gawain.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="utos-item" data-text="Magsalita tungkol sa iyong nararamdaman sa mga taong tiwala mo, hindi sa kanila.">
+                <span class="emoji">🗣️</span>
+                <span class="text">Magsalita tungkol sa iyong nararamdaman.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="utos-item" data-text="Itakda ang mga hangganan sa mga kaibigang pareho kayo para maiwasan ang mga kakaibang sitwasyon.">
+                <span class="emoji">🛑</span>
+                <span class="text">Itakda ang mga hangganan sa mga kaibigang pareho kayo.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="utos-item" data-text=" lumaki mula sa karanasang ito at maging mas malakas pa kaysa dati.">
+                <span class="emoji">🌱</span>
+                <span class="text">lumaki mula sa karanasang ito.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="utos-item" data-text="Matuto ulit na mahalin ang iyong sarili. Ikaw ay karapat-dapat sa kaligayahan kahit walang sila.">
+                <span class="emoji">❤️</span>
+                <span class="text">Matuto ulit na mahalin ang iyong sarili.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+        </div>
+        
+        <div class="summary-section" data-text="Ang pag-move on ay tumatagal, pero bawat hakbang pasulong ay progreso. Magpakumbaba ka sa iyong sarili. Tandaan: Ang pinakamagandang paghihiganti ay buhay na masaya!">
+            <div class="summary-emoji">📜</div>
+            <div class="text">Iklik dito para sa Buod</div>
+        </div>
+    </div>
+
+    <script>
+        const synth = window.speechSynthesis;
+        let speaking = false;
+
+        function speak(text) {
+            if (speaking) return; // Pigilan ang overlapping speech
+            
+            speaking = true;
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Randomize voice para sa iba't ibang tunog
+            const voices = synth.getVoices();
+            if (voices.length > 0) {
+                const randomVoice = voices[Math.floor(Math.random() * voices.length)];
+                utterance.voice = randomVoice;
+            }
+            
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            
+            utterance.onend = () => {
+                speaking = false;
+            };
+            
+            synth.speak(utterance);
+        }
+
+        document.querySelectorAll('.utos-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const text = item.getAttribute('data-text');
+                speak(text);
+                
+                // Visual feedback
+                const indicator = item.querySelector('.speaking-indicator');
+                indicator.classList.add('speaking');
+                setTimeout(() => indicator.classList.remove('speaking'), 2000);
+            });
+        });
+
+        document.querySelector('.summary-section').addEventListener('click', () => {
+            const text = document.querySelector('.summary-section').getAttribute('data-text');
+            speak(text);
+            
+            // Visual feedback
+            const emoji = document.querySelector('.summary-emoji');
+            emoji.classList.add('pulse');
+            setTimeout(() => emoji.classList.remove('pulse'), 2000);
+        });
+
+        // Idagdag ang click handlers para sa indibidwal na emoji
+        document.querySelectorAll('.emoji').forEach((emoji, index) => {
+            emoji.addEventListener('click', () => {
+                const messages = [
+                    "Wag kang tanga! Huwag nang mag-stalk ng mga social media nila!",
+                    "Wag kang tanga! Tanggapin mo na na wala na!",
+                    "Wag kang tanga! Pahalagahan ang iyong sarili!",
+                    "Wag kang tanga! Palibutan mo ang iyong sarili ng mga kaibigan na sumusuporta!",
+                    "Wag kang tanga! Buhayin muli ang iyong mga hobi!",
+                    "Wag kang tanga! Magplano ng bagong gawain!",
+                    "Wag kang tanga! Magsalita tungkol sa iyong nararamdaman!",
+                    "Wag kang tanga! Itakda ang mga hangganan sa mga kaibigang pareho kayo!",
+                    "Wag kang tanga! lumaki mula sa karanasang ito!",
+                    "Wag kang tanga! Matuto ulit na mahalin ang iyong sarili!"
+                ];
+                speak(messages[index]);
+            });
+        });
+    </script>
+</body>
+</html>
